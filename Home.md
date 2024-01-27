@@ -6,21 +6,9 @@ Happy Coding, Dan 👨🏻‍💻
 
 JavaScript Turbo is based on: [Atom Turbo JavaScript](https://github.com/extrabacon/atom-turbo-javascript)
 
-## Getting Started
-
-To get started with JavaScript Turbo, clone the repository and explore the provided `.md` files. These files contain various JavaScript snippets and utilities.
-
 ## Use Cases
 
 The JavaScript Turbo snippets and utilities can be used in a variety of scenarios to enhance your JavaScript development experience. Here are some common use cases:
-
-### Web Server Setup
-
-The provided Express.js server setup can be used as a starting point for developing web applications. It can be used to serve static files, handle API requests, and more.
-
-### Strict Mode
-
-The 'use strict' snippet can be used in any JavaScript file to enforce stricter parsing and error handling. This can help catch common coding mistakes and "unsafe" actions, such as using undeclared variables.
 
 ### Code Shortcuts
 
